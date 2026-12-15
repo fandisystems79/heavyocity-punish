@@ -75,3 +75,4 @@ Version 5.4.1 corrected the tone control response curve, which shifted the cente
 Heavyocity and Punish are trademarks of Heavyocity Media, Inc. Windows is a trademark of Microsoft Corporation. Plugin formats VST and VST3 are trademarks of Steinberg Media Technologies GmbH. All other product names are property of their respective owners.
 
 <!-- m:429f5b0c02 -->
+
